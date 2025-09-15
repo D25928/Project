@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> GAME </title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .container{
+            height: 170px;
+            width: 400px;
+           /* background-color: whitesmoke;*/
+            margin: 20px;
+            display: flexbox;
+            justify-content: center;
+            align-items: center;
+            
+            
+
+        }
+        .but{
+            background-color: rgb(105, 196, 105);
+            margin-top: 40px;
+            height: 40px;
+            width: 90px;
+            border-radius: 10px;
+            margin-left: 5px;
+            width: 120px;
+            color: white;
+            font-size: 18px;
+        }
+        .but:hover{
+            background-color: aqua;
+        }
+        .but:active{
+            background-color: red;
+
+        }
+        .my{
+            padding-top: 20px;
+            margin-left:5px;
+
+            
+        }
+        .me{
+        margin-left: 10px;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="me"> Rock Paper Scissiors Game</h1>
+        <p class="my"> Click on one of the following game to play </p>
+
+        <button type="button" class="but" onclick="rock();"> 👊 Rock</button>
+        <button type="button" class="but" onclick="paper();"> ✋ Paper</button>
+         <button type="button" class="but" onclick="Scissiors();"> ✌️ Scissiors</button>
+         <h4 id="result"></h4>
+    </div>
+    <script src="decisionControl.js"></script>
+</body>
+</html>
